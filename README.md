@@ -301,26 +301,7 @@ They are saved with their output and can be read here without running anything. 
 
 ## How it is built
 
-```mermaid
-flowchart TD
-  A[307,511 applications<br>1.67 m earlier ones] -->|SQL, DuckDB| B[58 answers<br>nothing protected]
-  B --> S[Search<br>successive halving]
-  S --> C[Random forest]
-  S --> D[XGBoost]
-  S --> E[CatBoost]
-  C --> F[One voice<br>calibrated]
-  D --> F
-  E --> F
-  F --> G[Default clock<br>and its weather]
-  A -->|150,000 loan lives<br>one for each customer| H[Early-end clock]
-  G --> I[Price and limit<br>of the loan]
-  H --> I
-  I --> J[Yes, no, or<br>a person looks]
-  J --> K[SHAP<br>the letter]
-  J --> L[Evals] --> M[FastAPI]
-  M --> N[Alarms]
-  N -->|learn again| S
-```
+![From two files to a desk that notices when it has to learn again](reports/figures/37_how_it_is_built.png)
 
 | Where | What |
 |---|---|
