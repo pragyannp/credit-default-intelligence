@@ -326,7 +326,7 @@ flowchart TD
 |---|---|
 | `sql/` | Checks, the applicants, their earlier loans, the lives of the loans |
 | `src/credit_intelligence/` | `features`, `forests`, `tuning`, `calibration`, `threshold`, `imbalance`, `fair`, `hazard`, `value`, `desk`, `explain`, `patterns`, `monitor`, `ab_test`, `evals`, `api` |
-| `tests/` | 50 tests on an invented lender whose risks are known, so that no download is needed |
+| `tests/` | 52 tests on an invented lender whose risks are known, so that no download is needed |
 
 There is no database server. DuckDB reads the two CSV files with SQL where they lie, and a server would only hold a second copy of the same rows.
 

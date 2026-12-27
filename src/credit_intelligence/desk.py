@@ -28,7 +28,7 @@ class Desk:
     ensemble: Ensemble
     early: EarlyEnd
     term: Term
-    usual_loan: pd.Series  # what the early-end clock takes as usual when a new application doesn't say it
+    usual_loan: dict[str, float]  # what the early-end clock takes as usual when a new application doesn't say it
     weather: Weather
     cap: float = settings.CAP
     letter: explain.Letter | None = None

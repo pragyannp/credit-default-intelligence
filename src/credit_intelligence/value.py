@@ -45,7 +45,7 @@ class Term:
         )  # half years, and never free of interest
 
 
-def as_loans(credit: np.ndarray, instalment: np.ndarray, months: np.ndarray, usual: pd.Series) -> pd.DataFrame:
+def as_loans(credit: np.ndarray, instalment: np.ndarray, months: np.ndarray, usual: dict[str, float]) -> pd.DataFrame:
     """New cash loans in the words of the early-end clock. What isn't known yet is taken as usual."""
     a = np.asarray(credit, float) / np.asarray(instalment, float)
     rate = monthly_rate(a, months)

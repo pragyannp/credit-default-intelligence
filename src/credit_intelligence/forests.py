@@ -187,6 +187,7 @@ class Line:
     """From a score to a probability: a logistic regression whose line may bend twice, one standard deviation below and above the middle.
 
     A straight line (Platt) promises too much risk to the safest customers. The bent one keeps the order of the people and mends the level.
+    With few people an end can tip over by chance. Then nobody knows its slope, and one straight line has to do.
     """
 
     at: tuple[float, float] = (-1.0, 1.0)
@@ -200,6 +201,9 @@ class Line:
         r = LogisticRegression(C=1e6, max_iter=5000).fit(self._bends(v), bad)
         c = r.coef_[0]
         self.b0, self.slopes = float(r.intercept_[0]), (float(c[0] + c[1]), float(c[0]), float(c[0] + c[2]))
+        if min(self.slopes) <= 0:
+            r = LogisticRegression(C=1e6, max_iter=5000).fit(v[:, None], bad)
+            self.b0, self.slopes = float(r.intercept_[0]), (float(r.coef_[0, 0]),) * 3
         if min(self.slopes) <= 0:
             raise ValueError("A higher score has to mean a higher risk.")
         return self

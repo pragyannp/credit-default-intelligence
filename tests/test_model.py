@@ -62,6 +62,16 @@ def test_calibration_is_chosen_without_the_exam(world):
     assert t.loc[t["way"] != "Nothing", "cross-validated log loss"].notna().all()
 
 
+def test_a_line_that_would_tip_over_becomes_straight():
+    v = np.linspace(-3, 3, 600)
+    bad = np.random.default_rng(3).random(600) < forests.sigmoid(1.5 * v - 1)
+    bad[v < -2] = np.arange((v < -2).sum()) < 20  # by bad luck the very safest are the ones who default
+    line = forests.Line().fit(v, bad)
+    assert len(set(line.slopes)) == 1 and line.slopes[0] > 0
+    with pytest.raises(ValueError):
+        forests.Line().fit(-v, bad)
+
+
 def test_every_forest_is_heard_and_the_best_mixture_wins(world):
     t = pd.read_csv(settings.REPORTS / "voices.csv")
     for name in ("plain", "fair"):

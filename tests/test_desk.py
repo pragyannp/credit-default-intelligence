@@ -1,6 +1,11 @@
 """The desk, the letter, the evals, the A/B plan and the web service."""
 
+import io
 import json
+import pickle
+import re
+import sys
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -15,6 +20,21 @@ def test_verdicts_follow_the_votes(world):
     d = pipeline.load("decisions")
     assert set(d["verdict"]) <= {YES, LOOK, NO}
     assert (d.loc[d["verdict"] == YES, "votes"] == 3).all() and (d.loc[d["verdict"] == NO, "votes"] == 0).all()
+
+
+def test_the_desk_opens_on_every_computer(world):
+    """The kept desk may only need the packages of requirements.txt, or it opens here and nowhere else."""
+    needed = set()
+
+    class Reader(pickle.Unpickler):
+        def find_class(self, module, name):
+            needed.add(module.split(".")[0])
+            return super().find_class(module, name)
+
+    Reader(io.BytesIO((settings.ARTIFACTS / "desk.pkl").read_bytes())).load()
+    listed = re.findall(r"^([a-z-]+)==", (Path(__file__).parents[1] / "requirements.txt").read_text("utf-8"), re.M)
+    names = {"scikit-learn": "sklearn"}
+    assert needed <= {names.get(n, n) for n in listed} | {"credit_intelligence"} | set(sys.stdlib_module_names)
 
 
 def test_the_limit_is_where_the_fair_rate_meets_the_cap(world):

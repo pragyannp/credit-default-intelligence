@@ -366,7 +366,8 @@ def wind() -> None:
     loans = clock_loans(p, p.learn, CLOCK_LOANS)
     keep(hazard.EarlyEnd().fit(loans), "early")
     keep(value.Term().fit(loans), "term")
-    keep(loans[loans["cash"] == 1][["down_payment", "insured", "new_client", "at_the_office"]].mean(), "usual_loan")
+    usual = loans[loans["cash"] == 1][["down_payment", "insured", "new_client", "at_the_office"]].mean()
+    keep({str(k): float(v) for k, v in usual.items()}, "usual_loan")  # plain, so that the desk opens on every computer
     weather = value.set_weather(float(y.mean()))
     keep(weather, "weather")
     note(
