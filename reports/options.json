@@ -1,0 +1,24 @@
+{
+ "CatBoost": {
+  "learning_rate": 0.04695,
+  "depth": 4,
+  "l2_leaf_reg": 24.3744,
+  "rsm": 0.42767,
+  "random_strength": 4.70981
+ },
+ "Random forest": {
+  "min_samples_leaf": 25,
+  "max_features": 0.2,
+  "max_samples": 0.6,
+  "max_leaf_nodes": 1000
+ },
+ "XGBoost": {
+  "eta": 0.02828,
+  "max_depth": 5,
+  "min_child_weight": 9.02899,
+  "subsample": 0.84502,
+  "colsample_bytree": 0.22637,
+  "reg_lambda": 0.58929,
+  "reg_alpha": 0.1147
+ }
+}

@@ -1,0 +1,117 @@
+secret,question,tells the secret,tells the default
+gender,score_1,0.686259,0.668432
+gender,owns_car,0.671952,0.514123
+gender,income,0.634236,0.514313
+gender,burden,0.602349,0.500341
+gender,credit_to_income,0.577964,0.506781
+gender,instalment_to_income,0.568755,0.516653
+gender,months_left,0.5649,0.537275
+gender,works_elsewhere,0.55839,0.542443
+gender,instalment,0.550757,0.501425
+gender,score_mean,0.549724,0.718403
+gender,years_in_job,0.545521,0.589887
+gender,score_high,0.545348,0.688821
+gender,cash_loans,0.543596,0.51905
+gender,document_3,0.54316,0.53556
+gender,usual_term,0.542908,0.509605
+gender,credit_to_instalment,0.541683,0.536497
+gender,score_low,0.540738,0.6913
+gender,instalment_to_usual,0.539903,0.553168
+gender,years_registered,0.539818,0.540416
+gender,last_price_level,0.539657,0.566474
+gender,instalments_running,0.537096,0.512842
+gender,months_paid,0.534862,0.546806
+gender,credit_to_largest,0.534205,0.53371
+gender,asked_to_income,0.533751,0.5203
+gender,loans_running,0.533741,0.502589
+gender,car_age,0.531854,0.550825
+gender,down_payment,0.529091,0.532666
+gender,dear_share,0.526541,0.549869
+gender,granted_to_asked,0.524356,0.554814
+gender,earlier_approved,0.523882,0.544172
+gender,insured_share,0.523551,0.508374
+gender,owns_home,0.522199,0.508586
+gender,earlier_applications,0.518121,0.504668
+gender,refused_for_score,0.517687,0.522333
+gender,years_same_phone,0.517356,0.559486
+gender,earlier_cancelled,0.515783,0.510921
+gender,lives_elsewhere,0.514046,0.524544
+gender,years_since_last,0.513347,0.52741
+gender,credit,0.512308,0.52041
+gender,years_known,0.512175,0.562389
+gender,consumer_loans,0.510968,0.545394
+gender,goods_price,0.510683,0.536042
+gender,score_3,0.509347,0.681441
+gender,cards,0.508318,0.513186
+gender,refused_last_year,0.50747,0.544872
+gender,enquiries_year,0.507168,0.517487
+gender,enquiries_month,0.505941,0.505161
+gender,days_to_close,0.504976,0.507564
+gender,refused_for_limit,0.504683,0.525814
+gender,score_2,0.504642,0.655413
+gender,closed_early,0.503956,0.505947
+gender,refused_share,0.503951,0.562838
+gender,revolving,0.503439,0.516058
+gender,enquiries_quarter,0.503162,0.505391
+gender,years_same_id,0.502638,0.562599
+gender,last_was_refused,0.501443,0.532411
+gender,goods_to_credit,0.500204,0.571249
+gender,earlier_refused,0.500044,0.556613
+under 30,score_1,0.785991,0.668432
+under 30,years_same_id,0.760432,0.562599
+under 30,score_mean,0.70386,0.718403
+under 30,years_in_job,0.703813,0.589887
+under 30,score_high,0.678223,0.688821
+under 30,score_low,0.676531,0.6913
+under 30,score_3,0.644558,0.681441
+under 30,months_left,0.634833,0.537275
+under 30,years_known,0.629444,0.562389
+under 30,cash_loans,0.618347,0.51905
+under 30,goods_price,0.61472,0.536042
+under 30,credit,0.614541,0.52041
+under 30,insured_share,0.610801,0.508374
+under 30,years_registered,0.60984,0.540416
+under 30,credit_to_instalment,0.607099,0.536497
+under 30,score_2,0.601609,0.655413
+under 30,credit_to_income,0.60095,0.506781
+under 30,years_same_phone,0.598878,0.559486
+under 30,burden,0.594612,0.500341
+under 30,works_elsewhere,0.584673,0.542443
+under 30,months_paid,0.581528,0.546806
+under 30,usual_term,0.577509,0.509605
+under 30,instalments_running,0.569571,0.512842
+under 30,instalment,0.56558,0.501425
+under 30,earlier_approved,0.561727,0.544172
+under 30,lives_elsewhere,0.558223,0.524544
+under 30,last_price_level,0.551359,0.566474
+under 30,earlier_applications,0.548544,0.504668
+under 30,credit_to_largest,0.547511,0.53371
+under 30,instalment_to_income,0.546348,0.516653
+under 30,owns_home,0.54562,0.508586
+under 30,loans_running,0.544788,0.502589
+under 30,earlier_cancelled,0.541219,0.510921
+under 30,consumer_loans,0.540184,0.545394
+under 30,dear_share,0.538631,0.549869
+under 30,revolving,0.532243,0.516058
+under 30,goods_to_credit,0.53101,0.571249
+under 30,refused_for_score,0.528587,0.522333
+under 30,cards,0.528409,0.513186
+under 30,enquiries_year,0.527249,0.517487
+under 30,income,0.526064,0.514313
+under 30,refused_for_limit,0.524642,0.525814
+under 30,instalment_to_usual,0.524359,0.553168
+under 30,days_to_close,0.521873,0.507564
+under 30,granted_to_asked,0.517065,0.554814
+under 30,years_since_last,0.516913,0.52741
+under 30,owns_car,0.51553,0.514123
+under 30,down_payment,0.515161,0.532666
+under 30,refused_share,0.513601,0.562838
+under 30,document_3,0.511471,0.53556
+under 30,enquiries_month,0.510788,0.505161
+under 30,last_was_refused,0.507349,0.532411
+under 30,asked_to_income,0.507133,0.5203
+under 30,earlier_refused,0.506726,0.556613
+under 30,closed_early,0.506358,0.505947
+under 30,refused_last_year,0.501017,0.544872
+under 30,car_age,0.500464,0.550825
+under 30,enquiries_quarter,0.50031,0.505391

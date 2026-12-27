@@ -1,0 +1,3 @@
+group,calibration error,log loss,brier,mean promised,came
+Men,0.017899,0.293312,0.0842386,0.0858188,0.103718
+Women,0.00965996,0.218966,0.0587408,0.0782463,0.0688251

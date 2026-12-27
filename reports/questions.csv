@@ -1,0 +1,6 @@
+questions,number,auc,caught,men to women,under 30 to others
+Everything in the file,73,0.782208,0.55287,0.865338,0.784552
+"Without gender, age and family",68,0.777939,0.546626,0.911099,0.749105
+"Also without job, schooling, address and friends (used from here on)",58,0.772978,0.539174,0.935367,0.718811
+Also without the earlier loans,29,0.762179,0.526284,0.924768,0.704511
+Also without the credit bureau scores,52,0.725389,0.468278,0.95803,0.747147

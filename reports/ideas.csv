@@ -1,0 +1,5 @@
+idea,model,seed,auc,log_loss
+neighbours,without,1,0.770926,0.24196
+neighbours,with,1,0.769754,0.24236
+neighbours,without,2,0.770882,0.242019
+neighbours,with,2,0.770302,0.242311

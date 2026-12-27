@@ -1,0 +1,14 @@
+# The exact versions the results were made with
+catboost==1.2.10
+duckdb==1.5.3
+fastapi==0.136.1
+imbalanced-learn==0.14.2
+matplotlib==3.10.8
+numpy==2.4.6
+pandas==3.0.3
+pydantic==2.13.3
+scikit-learn==1.9.0
+scipy==1.17.1
+shap==0.51.0
+uvicorn==0.46.0
+xgboost==3.2.0

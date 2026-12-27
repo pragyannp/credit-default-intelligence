@@ -1,0 +1,352 @@
+{
+ "data": {
+  "applicants": 307511,
+  "bad": 0.08072881945686496,
+  "questions allowed": 58
+ },
+ "proxies": {
+  "gender": 0.7826866779301058,
+  "under 30": 0.9412792551176852
+ },
+ "fairness term": 0.1,
+ "weather": {
+  "kappa": 0.6,
+  "sigma": 0.864,
+  "defaults in a very bad year (Basel)": 0.20735095957067018
+ },
+ "against the scorecard": {
+  "three forests": {
+   "auc": [
+    0.012677520039867694,
+    0.010508465521773511,
+    0.014785943563314393
+   ],
+   "caught": [
+    0.02093823954818774,
+    0.01240248151212848,
+    0.029426862084635408
+   ],
+   "bad among approved": [
+    -0.0020827510072794235,
+    -0.002896555349205914,
+    -0.0012220460947788337
+   ]
+  },
+  "three fair forests": {
+   "auc": [
+    0.005990855555770096,
+    0.002577202010931601,
+    0.009198366243979001
+   ],
+   "caught": [
+    0.011700424590934339,
+    0.002429817472582166,
+    0.021080156463912838
+   ],
+   "bad among approved": [
+    -0.0011636664358074902,
+    -0.002054174481224244,
+    -0.00024050506062731764
+   ]
+  },
+  "XGBoost alone to three forests": {
+   "auc": [
+    -0.0012364047761549328,
+    -0.0019916127623814785,
+    -0.00044128784512220156
+   ],
+   "caught": [
+    -0.004946327243046838,
+    -0.009646557043679808,
+    -0.00020093358016035347
+   ],
+   "bad among approved": [
+    0.0004916804617497856,
+    1.908050315956953e-05,
+    0.0009620202425092673
+   ]
+  },
+  "more yes at the same risk": {
+   "plain": 0.019137277856364654,
+   "fair": 0.01177178349023622
+  }
+ },
+ "scores": {
+  "card": {
+   "auc": 0.759100758263378,
+   "pr_auc": 0.23474337579067903,
+   "brier": 0.06810098270061866,
+   "calibration error": 0.0029418876976818487,
+   "ks": 0.3898203160209122
+  },
+  "plain": {
+   "auc": 0.7717501409010551,
+   "pr_auc": 0.25554326067017774,
+   "brier": 0.06713943729504838,
+   "calibration error": 0.0026819078475526013,
+   "ks": 0.41100794813401975
+  },
+  "fair": {
+   "auc": 0.765024562435474,
+   "pr_auc": 0.25112791304769494,
+   "brier": 0.06743863221860723,
+   "calibration error": 0.004631142865817621,
+   "ks": 0.4002115092178199
+  }
+ },
+ "f2": {
+  "plain": {
+   "cut": 0.08815165534218605,
+   "f2": 0.4357774037450032
+  },
+  "fair": {
+   "cut": 0.08074815071770698,
+   "f2": 0.4296491500025836
+  }
+ },
+ "prices": {
+  "fair rate": [
+   0.10541152954101562,
+   0.11335372924804688,
+   0.12569046020507812,
+   0.15891265869140625,
+   0.2694740295410156
+  ],
+  "charged": [
+   0.21934687346220016,
+   0.27946843206882477,
+   0.3643478751182556,
+   0.4556846469640732,
+   0.6154362201690664
+  ],
+  "expected months": 16.577138383789556,
+  "planned months": 36.47870835568997,
+  "refused although the offered rate would pay": 0.17086971367250378,
+  "pays at the offered rate": 0.9820821748532592
+ },
+ "without the second clock": {
+  "value per 100 lent": 17.66964597720794,
+  "without early ends": 29.28115737336979,
+  "months": 16.577138383789556,
+  "months without early ends": 32.04748791797384
+ },
+ "tuning": {
+  "CatBoost": {
+   "settings tried": 18,
+   "fits": 81,
+   "log loss": 0.24548565474933404,
+   "auc": 0.7621161277856326,
+   "by hand in the first round": 0.24959026512464821,
+   "best in the first round": 0.249423235467897,
+   "by hand in the last round": 0.24557374020198838
+  },
+  "Random forest": {
+   "settings tried": 12,
+   "fits": 54,
+   "log loss": 0.24840487641753498,
+   "auc": 0.750948925407616,
+   "by hand in the first round": 0.25102139872130375,
+   "best in the first round": 0.25097223895443715,
+   "by hand in the last round": 0.24840487641753498
+  },
+  "XGBoost": {
+   "settings tried": 27,
+   "fits": 120,
+   "log loss": 0.24436711439357298,
+   "auc": 0.7649921109985202,
+   "by hand in the first round": 0.248838699354016,
+   "best in the first round": 0.24848303907309724,
+   "by hand in the last round": 0.24463073123487988
+  }
+ },
+ "the smote trap": {
+  "reported f2": 0.9091268827725636,
+  "reported auc": 0.9725042737170455,
+  "real f2": 0.11000463177396944,
+  "real auc": 0.7211817060931347
+ },
+ "stratified": {
+  "learn": 0.08072908198107379,
+  "watch": 0.08071282234724074,
+  "tune": 0.08074534161490683,
+  "exam": 0.08072776937710356,
+  "2,000 people drawn at random, 95% range": [
+   0.06948750000000001,
+   0.093
+  ]
+ },
+ "letters": {
+  "refused people looked at": 750,
+  "with at least one reason": 1.0,
+  "reasons on average": 3.8013333333333335,
+  "largest gap between the sum of reasons and the score": 6.659381317941637e-06,
+  "would get a yes without the named reasons": 1.0,
+  "with as many topics drawn by luck": 0.4653333333333333
+ },
+ "steps against the direction": {
+  "enquiries_year": 0.0,
+  "burden": 0.0,
+  "years_in_job": 0.0,
+  "years_same_id": 9.195402298850575e-05,
+  "refused_share": 0.0
+ },
+ "interest": {
+  "loans": 6768,
+  "came": 83.25793522531058,
+  "the clock said": 83.06862663529081
+ },
+ "term": {
+  "exact": 0.9206560283687943,
+  "within half a year": 0.9921690307328606
+ },
+ "closed form": {
+  "survival, formula": 0.9205151336992724,
+  "survival, 40,000 paths": 0.9205830128186328,
+  "error of the paths": 0.0001527819853844193
+ },
+ "bad years, loss per unit lent": {
+  "everybody, common weather": {
+   "mean": 0.046544895628284164,
+   "sd": 0.017032239173182643,
+   "1 in 100": 0.09140950753074793,
+   "1 in 1000": 0.11173239479918413
+  },
+  "everybody, everybody alone": {
+   "mean": 0.04645872376777263,
+   "sd": 0.0007249279502687192,
+   "1 in 100": 0.04818273871246293,
+   "1 in 1000": 0.04862093467819606
+  },
+  "the approved, common weather": {
+   "mean": 0.028573135011710448,
+   "sd": 0.011181648651973608,
+   "1 in 100": 0.05917257280863365,
+   "1 in 1000": 0.0735942207688121
+  },
+  "the approved, everybody alone": {
+   "mean": 0.028512345671601814,
+   "sd": 0.0006751695031609908,
+   "1 in 100": 0.030058167305060324,
+   "1 in 1000": 0.030688668390493102
+  }
+ },
+ "interactions (Friedman's H)": {
+  "scores and length": 0.09923137689737534,
+  "goods and length": 0.22476303588486812,
+  "scores and job": 0.020478424157696986,
+  "scores and refusals": 0.05245257504049944
+ },
+ "threshold": {
+  "cuts": {
+   "One half": 0.5,
+   "Best F2": 0.08074815071770698,
+   "KS: ranks furthest apart": 0.07391004101152492,
+   "p* of the average loan": 0.16030821477437132,
+   "Highest value": 0.115
+  },
+  "average loan: brings when good, costs when bad": [
+   8.138879695686876,
+   42.63131762166263
+  ],
+  "loan at the border: brings when good, costs when bad": [
+   6.520993180321534,
+   43.06775197096535
+  ],
+  "best cut, 95% range": [
+   0.105,
+   0.135
+  ],
+  "best cut on the exam": 0.14,
+  "share of the best possible value on the exam": 0.9931525555572087,
+  "limits of the desk": [
+   0.12811431884765626,
+   0.12910003662109376,
+   0.12973785400390625,
+   0.13043365478515626,
+   0.13112945556640626
+  ],
+  "a limit for every loan against the best cut": [
+   0.034223526406621047,
+   0.012748871458236541,
+   0.0551695855139296
+  ],
+  "the best cut against one half": [
+   0.8894631236330862,
+   0.8148748814254697,
+   0.9651345171293504
+  ],
+  "the best cut against the best F2": [
+   0.20981868647985433,
+   0.1660662568553042,
+   0.25083497830635226
+  ],
+  "calibrated against not calibrated": [
+   1.4881008216665161,
+   1.418374756137103,
+   1.5674549897745047
+  ]
+ },
+ "against an equally fair scorecard": {
+  "strength": 0.1,
+  "three fair forests": {
+   "auc": [
+    0.016279058353970904,
+    0.012848620522457836,
+    0.01935360112272845
+   ],
+   "caught": [
+    0.03253155726396444,
+    0.02389488385061772,
+    0.0414681403315023
+   ],
+   "bad among approved": [
+    -0.00323530891988315,
+    -0.0041500805307663445,
+    -0.002394505614267111
+   ]
+  }
+ },
+ "ab test": {
+  "swapped in": 0.03700632489472058,
+  "swapped out": 0.03700632489472058,
+  "default rate in": 0.1234622144112478,
+  "default rate out": 0.14938488576449913,
+  "approved per group": 2749,
+  "applicants": 148570,
+  "default rate scorecard": 0.0500050105220964,
+  "default rate desk": 0.048822527307345424,
+  "approved per group without the trick": 527332,
+  "applicants without the trick": 1300031,
+  "false alarms": 0.05
+ },
+ "patterns": {
+  "found": 2020,
+  "kept": 6,
+  "purity": 0.23,
+  "refused": 0.1713087166479684,
+  "caught": 0.42880161127895267,
+  "caught by the forests with as many noes": 0.481570996978852,
+  "share of what the forests are worth": 0.7478701997472949,
+  "under 30 to others": 0.7205304610732517,
+  "a person looks, and a pattern fits": {
+   "people": 1712,
+   "bad": 0.12324766355140188
+  },
+  "a person looks, and none fits": {
+   "people": 3178,
+   "bad": 0.13089993706733793
+  }
+ },
+ "voices": {
+  "plain": {
+   "Random forest": 0.1,
+   "XGBoost": 0.4,
+   "CatBoost": 0.5
+  },
+  "fair": {
+   "Random forest": 0.1,
+   "XGBoost": 0.6,
+   "CatBoost": 0.3
+  }
+ }
+}

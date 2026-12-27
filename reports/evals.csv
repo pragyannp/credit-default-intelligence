@@ -1,0 +1,16 @@
+eval,value,rule,limit,decides,passed
+Protected answers among the inputs,0,<=,0,law,True
+Men approved as often as women (four fifths),0.955801,>=,0.8,law,True
+Good customers: men approved as often as women,0.970635,>=,0.8,law,True
+People under 30 approved as often as older ones,0.82059,>=,0.8,law,True
+Every family status approved as often as the best one,0.911955,>=,0.8,law,True
+Refused people who get at least one specific reason,1,>=,1,law,True
+Reasons and score differ by at most,6.65938e-06,<=,0.001,letter,True
+Refused who would get a yes without the named reasons,1,>=,0.5,letter,True
+"Catches more defaults than the scorecard (low end, share)",0.00242982,>=,0,release,True
+"Ranks better than the scorecard (low end, AUC)",0.0025772,>=,0,release,True
+Promised and real risk apart (calibration error),0.00463114,<=,0.01,release,True
+Value of the cut found on the tuning part over the best one possible on the exam,0.993153,>=,0.95,release,True
+Applications that a person has to look at,0.0795083,<=,0.1,release,True
+"Early ends that came over early ends expected, loans never seen",0.0205632,<=,0.03,clock,True
+"The same in the newest half-year, for a clock that learnt before it",0.09408,<=,0.1,clock,True

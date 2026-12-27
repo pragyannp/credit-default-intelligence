@@ -1,0 +1,12 @@
+question,group,people,bad
+gender,Men,105059,0.101419
+gender,Women,202448,0.0699933
+age,30 to 44,123737,0.0900216
+age,45 to 61,114854,0.06436
+age,62 and over,23734,0.0473161
+age,Under 30,45186,0.114438
+family,Living together,29775,0.0994458
+family,Married,196432,0.0755987
+family,Separated,19770,0.0819423
+family,Single,45444,0.0980768
+family,Widowed,16088,0.0582422

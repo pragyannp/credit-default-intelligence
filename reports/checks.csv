@@ -1,0 +1,15 @@
+looked_at,found,fine
+Every applicant appears once,0,True
+Every applicant has an outcome (missing),0,True
+Share with payment difficulties,0.0807,True
+"People ""employed for 1,000 years"" (the file writes 365243 days)",55374,False
+of them pensioners or without work,55374,True
+Applicants without a gender in the file,4,True
+"Youngest applicant, in years",20.5,True
+Applications without an instalment,12,True
+"Highest income over the usual one, in times",795,False
+Every earlier application appears once,0,True
+Share of earlier applications that were approved,0.621,True
+Earlier loans that are still running,211221,True
+Earlier decisions dated after the new application,0,True
+Share of applicants with an earlier application,0.946,True
