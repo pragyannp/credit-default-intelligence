@@ -302,7 +302,7 @@ They are saved with their output and can be read here without running anything. 
 ## How it is built
 
 ```mermaid
-flowchart LR
+flowchart TD
   A[307,511 applications<br>1.67 m earlier ones] -->|SQL, DuckDB| B[58 answers<br>nothing protected]
   B --> S[Search<br>successive halving]
   S --> C[Random forest]

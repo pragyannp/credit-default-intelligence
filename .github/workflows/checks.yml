@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.11", cache: pip }
-      - run: pip install -r requirements.txt && pip install --no-deps -e . && pip install pytest httpx ruff
+      - run: pip install -r requirements.txt && pip install --no-deps -e . && pip install pytest httpx ruff pytest-github-actions-annotate-failures
       - run: ruff check .
       - run: pytest -q          # on an invented lender, so that nothing has to be downloaded
       - run: python -m credit_intelligence evals   # a desk that fails them turns this check red
